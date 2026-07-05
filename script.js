@@ -1,0 +1,4 @@
+const c=document.getElementById('stars'),x=c.getContext('2d');function r(){c.width=innerWidth;c.height=innerHeight}r();onresize=r;
+let s=[...Array(120)].map(()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*2}));
+(function a(){x.clearRect(0,0,c.width,c.height);x.fillStyle='white';s.forEach(p=>{x.beginPath();x.arc(p.x,p.y,p.r,0,6.28);x.fill();});requestAnimationFrame(a)})();
+function confetti(){let d=document.getElementById('conf');for(let i=0;i<80;i++){let e=document.createElement('span');e.textContent='✨';e.style.left=Math.random()*100+'vw';e.style.animationDelay=(Math.random())+'s';d.appendChild(e);setTimeout(()=>e.remove(),3500);}}

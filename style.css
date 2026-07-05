@@ -1,0 +1,4 @@
+body{margin:0;background:#0b0d16;color:#fff;font-family:Arial}#stars{position:fixed;inset:0;z-index:-1}
+.card{max-width:900px;margin:auto;padding:30px;text-align:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+img{width:100%;border-radius:16px;transition:.3s}img:hover{transform:scale(1.03)}button{padding:12px 20px;border:none;border-radius:24px;background:#7c5cff;color:#fff}
+#conf span{position:fixed;top:-10px;font-size:20px;animation:f 3s linear forwards}@keyframes f{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
